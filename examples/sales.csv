@@ -1,0 +1,25 @@
+﻿ order_id ,date,region,channel,category,product,units,unit_price,amount,status,customer
+ORD-1001,2026-01-05, East ,Online,Accessories,USB-C Hub,3, 39.90 ,119.70,Completed,Acme Corp
+ORD-1002,2026/01/06,West,Online,Displays,27-inch Monitor,2,$189.00 ,378.00,Completed,Globex
+ORD-1003,2026-01-07 09:15:00,North,Retail,Accessories,Mechanical Keyboard,1,89.50,89.50,Completed,Initech
+,,,,,,,,,,
+ORD-1004,2026-01-08,South,Online,Accessories,Mouse Pad,10,12.00,120.00,Completed,Umbrella
+ORD-1005,2026-01-09,East,Partner,Displays,27-inch Monitor,4,185.00,740.00,Completed,Acme Corp
+ORD-1001,2026-01-05, East ,Online,Accessories,USB-C Hub,3, 39.90 ,119.70,Completed,Acme Corp
+ORD-1006,2026-01-10,West,Online,Accessories,Webcam,2,59.00,118.00,Refunded,Globex
+ORD-1007,2026-01-11,North,Online,Computers,Mini PC,1,499.00,499.00,Completed,Soylent
+ORD-1008,2026-01-12,South,Retail,Accessories,USB-C Hub,5,39.90,199.50,Completed,N/A
+ORD-1009,2026-01-13,East,Online,Computers,Mini PC,2,499.00,998.00,Completed,Initech
+ORD-1010,2026-01-14,West,Partner,Accessories,Mechanical Keyboard,6,85.00,510.00,Completed,Globex
+ORD-1011,2026-01-15,North,Online,Displays,27-inch Monitor,3,189.00,567.00,Completed,Soylent
+ORD-1012,2026-01-16,South,Online,Accessories,Webcam,4,59.00,236.00,Refunded,Umbrella
+ORD-1013,2026-01-17,East,Retail,Accessories,Mouse Pad,20,12.00,240.00,Completed,Acme Corp
+ORD-1014,2026-01-18,West,Online,Computers,Mini PC,1, 499.00 ,499.00,Completed,Globex
+ORD-1015,2026-01-19,North,Partner,Displays,27-inch Monitor,5,185.00,925.00,Completed,null
+ORD-1016,2026-01-20,South,Online,Accessories,Mechanical Keyboard,2,89.50,179.00,Completed,Initech
+ORD-1017,2026-01-21,East,Online,Accessories,USB-C Hub,8,39.90,319.20,Completed,Acme Corp
+ORD-1018,2026-01-22,West,Retail,Computers,Mini PC,1,499.00,-,Completed,Umbrella
+ORD-1019,2026-01-23,North,Online,Accessories,Webcam,3,59.00,177.00,Completed,Soylent
+ORD-1020,2026-01-24,South,Partner,Displays,27-inch Monitor,2,189.00,378.00,Completed,Umbrella
+ORD-1021,2026-01-25,East,Online,Accessories,Mouse Pad,15,12.00,180.00,Completed,Acme Corp
+ORD-1022,2026-01-26,West,Online,Computers,Mini PC,2,499.00,998.00,Completed,Globex
